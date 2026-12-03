@@ -170,7 +170,7 @@ error simulation planned in D19, which is clearly labelled, and (b) the test fix
 | Source | Content | Access | Licence/terms |
 |---|---|---|---|
 | [eSett Open Data API](https://api.opendata.esett.com) | Settled consumption, SE3 (and SE1–SE4 for reconciliation), 2019–2026 | Open REST, no key | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| [SMHI Open Data](https://opendata.smhi.se/apidocs/metobs/) | Hourly air temperature, 5 stations | Open REST, no key | CC BY 4.0 |
+| [SMHI Open Data](https://opendata.smhi.se/metobs/api) | Hourly air temperature, 5 stations | Open REST, no key | CC BY 4.0 |
 | [Open-Meteo Previous Runs API](https://open-meteo.com/en/docs/previous-runs-api) | Archived day-ahead temperature forecasts at the 5 stations, Sep 2025 – Oct 2026 (extension D20) | Open REST, no key | [CC BY 4.0](https://open-meteo.com/en/licence), weather data by Open-Meteo.com |
 
 Both sources are complete for Jan 2019 – Oct 2026: no missing or duplicate consumption
