@@ -1,6 +1,6 @@
 """Fetch and parse hourly air temperature from SMHI Open Data (Meteorological Observations).
 
-API docs: https://opendata.smhi.se/apidocs/metobs/ (no key required).
+API docs: https://opendata.smhi.se/metobs/api (no key required).
 Parameter 1 = air temperature, instantaneous value once per hour.
 Two periods are combined: `corrected-archive` (quality-controlled, ends a few
 months back) and `latest-months` (last ~4 months, less quality control).
